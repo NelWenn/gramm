@@ -1,19 +1,28 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/room-night.webp">
-    <img src="images/room-day.webp" width="100%" alt="A living room with walnut furniture: two shelves of record sleeves, a turntable on a sideboard, two speakers, an armchair and a plant.">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="images/turntable-dark.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="images/turntable-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="images/turntable-dark-moving.webp">
+    <img src="images/turntable-light-moving.webp" width="100%" alt="The GRAMM logo beside a record turning on a turntable set in walnut.">
   </picture>
 </p>
-
-<img src="images/icon.png" width="96" align="right" alt="The GRAMM icon: a record behind a walnut board">
 
 # GRAMM
 
 Your music, in a living room. A player for Mac, Windows and iPhone.
 
-Your favourite albums stand on the shelves, your playlists in the sideboard. Take a sleeve out, open it, and put the record on the turntable. The light follows the time of day: sun and leaves on the wall in the afternoon, lamps in the evening. The picture above does the same with your GitHub theme.
-
 **GRAMM is not on sale yet.** It will be a paid app, and its website is on the way. To hear when it comes out, press **Watch** at the top of this page, then **Custom** and **Releases**.
+
+## The room
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/room-night.webp">
+    <img src="images/room-day.webp" width="100%" alt="A living room with walnut furniture: two shelves of record sleeves, a turntable on a sideboard, two speakers, an armchair and a plant.">
+  </picture>
+</p>
+
+Your favourite albums stand on the shelves, your playlists in the sideboard. Take a sleeve out, open it, and put the record on the turntable. The light follows the time of day: sun and leaves on the wall in the afternoon, lamps in the evening. This picture does the same with your GitHub theme.
 
 ## The console
 
